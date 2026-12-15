@@ -2,6 +2,28 @@
 
 [Rule Book](README.md) / [Station gallery](docs/station.md) / [Roadmap](ROADMAP.md)
 
+## 15 December 2026 · Who took the printout?
+
+I gave the printer a job. You switch on the green lamp, walk over to the table by the phone and press E. The paper sticks out. You have to take it before the clock starts.
+
+That little gap between printing the sheet and picking it up gave me a useful co-op test. If I take the sheet and my friend joins a minute later, what does he see? Does he get another copy? Is the lamp still on?
+
+We’d already managed to get into the station together on two PCs. For this build I ran the host and a second player on my PC, with the second player joining after I’d taken the sheet. The lamp and sheet state matched, and the right worker showed up. Next I want to swap places and watch what happens when my friend runs the desk.
+
+### The crew
+
+All six workers are in the game now. The first time I played an animation in a test scene, the character crumpled. The skeleton had been imported with a root scale of 100 and the animation was using 1. I fixed how the game applies that scale, then went back over the hand attachment and the book you see another player holding.
+
+I’ve checked the imports for 38 clips. I still want to watch each worker turn on the stairs, raise the lantern and look down at the book. It’s easy to miss a bad grip when you’re the one holding it.
+
+### The checkerboard on the bridge
+
+During our multiplayer test, whole sections of the footbridge had the same grey squares as the bicycles and luggage trolley. I fixed the settings on 28 materials so Unreal can use them on repeated objects. I also changed the development launcher to wait for assets to finish compiling. The bridge looked right on my PC with the cache already built. The test I care about now is the first launch on the other PC.
+
+I also reworked the stair lining at all six subway entrances to tackle the flicker. The clearance checks passed. I still need to walk down each flight with the camera moving to see if the flicker is gone.
+
+[What works in the station and what I’m testing next](docs/player-systems.md)
+
 ## 14 December 2026 · The first shift
 
 A bench got in the way of the book.
