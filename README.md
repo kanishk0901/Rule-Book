@@ -12,17 +12,19 @@ The first train on your sheet is the 23:40 Mail, due on Platform 1. You have tim
 
 ## Where the game is now
 
-**14 December 2026 · Phase 3 · First-person prototype**
+**15 December 2026 · Phase 4 · Getting Monday night working**
 
-I’m building Rule Book in Unreal Engine 5.9 with C++ and Blender. The station has four platform faces, two footbridges and two subways. Right now I’m working on what it feels like to move through it with a lantern in one hand.
+I’m building Rule Book in Unreal Engine 5.9 using C++ and Blender. A friend is helping me with the game. We’ve walked around Koyal Halt together on two PCs. Now I want to see if we can run the place together.
 
-The latest build starts in the booking office. Taking a lantern signs you in as one of six workers. Each hook rings a different note. You can cover the light, read Monday’s orders and walk the station. The trains on the departure board are still just entries on a board.
+You pick one of six workers by taking a lantern off the rack. Switch on the desk lamp, print Monday’s sheet and pull it out of the printer. That last part starts the clock for everyone. The trains are still on paper, so for now I’m using the ledger to run through the night.
+
+[Latest devlog](DEVLOG.md) · [What I’m still testing](docs/player-systems.md#test-notes)
 
 | The waiting hall | The covered footbridge |
 | --- | --- |
 | [![Wooden benches under the departures board](screenshots/waiting-hall.png)](screenshots/waiting-hall.png) | [![Lamps reflected in wet tiles along the footbridge](screenshots/footbridge.png)](screenshots/footbridge.png) |
 
-The Windows editor build compiles. The next test is a two-player shift, starting with both players reaching for the same lantern. The target is solo play or a crew of up to six. Multiplayer, frame rate and the full week of shifts still need work.
+The latest build passed a late-join test on my PC. Next we’ll try the same thing on two machines, with the joining player at the desk. I’m aiming for solo play or a crew of up to six. I haven’t tested a full crew yet.
 
 ## What’s here
 
